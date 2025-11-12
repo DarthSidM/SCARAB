@@ -60,5 +60,5 @@ Think of it as your **embedded OS companion** — part problem-diagnoser, part s
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/DarthSidMDTU/SCARAB.git
+git clone https://github.com/DarthSidM/SCARAB.git
 cd SCARAB
